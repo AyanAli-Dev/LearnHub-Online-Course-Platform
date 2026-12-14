@@ -6,11 +6,11 @@ Udemy jaisa complete online learning platform.
 - [x] Home Page + Courses List - DONE Day 2
 - [x] Course Detail Page - DONE Day 3 - Bootstrap
 - [x] Student Dashboard - DONE Day 4 - Bootstrap
-- [ ] Teacher Dashboard - Next
+- [x] Teacher Dashboard - DONE Day 5 - Bootstrap
 ## Tech Used
 PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
 
 ## Status
-🚧 Day 3 Completed - Bootstrap Professional Version
+🚧 Day 5 Completed - Bootstrap Professional Version
 
 © 2026 LearnHub - All Rights Reserved
