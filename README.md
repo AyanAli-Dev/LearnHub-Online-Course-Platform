@@ -5,9 +5,8 @@ Udemy jaisa complete online learning platform.
 ## Features
 - [x] Home Page + Courses List - DONE Day 2
 - [x] Course Detail Page - DONE Day 3 - Bootstrap
-- [ ] Student Dashboard - Next
+- [x] Student Dashboard - DONE Day 4 - Bootstrap
 - [ ] Teacher Dashboard - Next
-
 ## Tech Used
 PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
 
