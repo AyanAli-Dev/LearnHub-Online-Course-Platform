@@ -1,16 +1,35 @@
-# 🎓 LearnHub - Online Course Platform
+# LearnHub - Online Course Platform
 
-Udemy jaisa complete online learning platform.
+An online course platform where students can browse courses, view course details and track their learning from a student dashboard. Teachers have a separate dashboard to manage their courses.
+
+---
 
 ## Features
-- [x] Home Page + Courses List - DONE Day 2
-- [x] Course Detail Page - DONE Day 3 - Bootstrap
-- [x] Student Dashboard - DONE Day 4 - Bootstrap
-- [x] Teacher Dashboard - DONE Day 5 - Bootstrap
-## Tech Used
-PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
 
-## Status
-✅ Completed - All Days Done! LearnHub Ready!
+- Home page with courses list
+- Course detail page
+- Student dashboard
+- Teacher dashboard
+- Student certificate page
+- Responsive design with Bootstrap
 
-© 2026 LearnHub - All Rights Reserved
+## Pages
+
+- `index.php` - Home page and courses list
+- `course-detail.php` - Single course details
+- `dashboard.php` - Student dashboard
+- `teacher-dashboard.php` - Teacher dashboard
+- `certificate.php` - Student certificate
+
+## Tech Stack
+
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+---
+
+Built by **Ayan Ali**
